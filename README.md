@@ -10,7 +10,7 @@
 
 <p align="center"> ${\color{#B14912}\textsf{Return}}$ ㅤㅤ ${\color{#D6A667}\textsf{to the}}$ ㅤㅤ ${\color{#EBF3C3}\textsf{source.}}$
 
-</a>   <p align="center"> <a href="https://en.pronouns.page/@SugarCoatedBlood#google_vignette">
+</a>   <p align="center"> <a href="https://pronouns.cc/@TIMELESSROT">
   <img src="https://github.com/TIMELESSROT/TIMELESSROT/blob/ad21f5ca1bff6bb92ca141931e0c4ac44caf93ac/511%20sin%20t%C3%ADtulo_20260925120529.png" width="200">ㅤ 
 
 <p align="center"> <img src="https://github.com/TIMELESSROT/TIMELESSROT/blob/ef74d4fc461db171d79d4a93d40a926f5605cf43/510%20sin%20t%C3%ADtulo_20260925064345.png" width="1000"/> 
