@@ -11,5 +11,5 @@
 
 
 </a>   <p align="center"> <a href="https://pronouns.cc/@TIMELESSROT">
-  <img src="https://github.com/TIMELESSROT/TIMELESSROT/blob/ad21f5ca1bff6bb92ca141931e0c4ac44caf93ac/511%20sin%20t%C3%ADtulo_20260925120529.png" width="200">ㅤ 
+  <img src="https://github.com/TIMELESSROT/TIMELESSROT/blob/449a915c76b352704b62a71d0296ddf378da087f/527%20sin%20t%C3%ADtulo_0001-34-02_20261202235817_edit_1419480039666790.png" width="200">ㅤ 
 
